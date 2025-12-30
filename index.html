@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 18 💖</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffd6e8, #fff0f7);
+      font-family: 'Georgia', serif;
+      padding: 20px;
+    }
+    .carta {
+      background: white;
+      max-width: 600px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #f166ac;
+      text-align: center;
+    }
+    .foto {
+      display: block;
+      margin: 20px auto;
+      width: 220px;
+      border-radius: 50%;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .boton-musica {
+      display: block;
+      margin: 25px auto;
+      padding: 15px 30px;
+      font-size: 18px;
+      background: linear-gradient(135deg, #ff5fa2, #ff8ac7);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    }
+    .boton-musica:active {
+      transform: scale(0.95);
+    }
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #333;
+    }
+    .firma {
+      margin-top: 30px;
+      text-align: right;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="carta">
+    <h1>Feliz 18 años 🎂</h1>
+
+    <img src="foto.jpg" alt="Nuestra foto" class="foto">
+
+    <button class="boton-musica" onclick="reproducirMusica()">
+      💖 Reproducir música 💖
+    </button>
+
+    <p>
+      Hoy no es un cumpleaños cualquiera. Hoy celebramos 18 años de tu sonrisa,
+      de tu forma única de ver el mundo y de todo lo hermoso que eres.
+    </p>
+
+    <p>
+      Verte crecer ha sido uno de los regalos más grandes de mi vida.
+      Gracias por cada risa, cada recuerdo y cada momento compartido.
+    </p>
+
+    <p>
+      Empieza una nueva etapa, y quiero que nunca olvides lo fuerte,
+      valiosa y especial que eres. Siempre voy a estar para ti.
+    </p>
+
+    <p>
+      Te deseo una vida llena de amor, sueños cumplidos y felicidad.
+    </p>
+
+    <div class="firma">
+      Con mucho cariño,<br>
+      Tu hermano Aaron
+    </div>
+  </div>
+
+  <audio id="musica" loop>
+    <source src="cancion.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function reproducirMusica() {
+      const musica = document.getElementById("musica");
+      musica.play();
+      document.querySelector(".boton-musica").innerText = "💞 Sonando… 💞";
+    }
+  </script>
+
+</body>
+</html>
